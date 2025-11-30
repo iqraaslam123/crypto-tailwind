@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <!-- flowbite -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.6.5/flowbite.min.js"></script>
+        <link rel="shortcut icon" href="./images/bitcoin.svg" type="image/x-icon">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <!-- 'sweetalert2' -->
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        
+         
+
+    <title> crypto </title>
+</head>
+<body class="bg-[#201f5c] text-white">
+
+   <!-- navbar -->
+<header class="body-font sticky top-0 z-50 ">
+  <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
+
+    <!-- Logo -->
+    <a class="flex title-font font-medium items-center text-white mb-4 md:mb-0">
+      <img src="./images/logo.svg" alt="">
+      <span class="ml-3 text-xl"></span>
+    </a>
+
+    <!-- Mobile Toggle Button -->
+    <button id="menu-btn" class="md:hidden text-white text-3xl ml-auto focus:outline-none">
+      ☰
+    </button>
+
+    <!-- Links -->
+    <nav id="menu"
+      class="hidden md:flex md:ml-auto md:mr-auto flex-col md:flex-row items-center text-base justify-center w-full md:w-auto mt-4 md:mt-0">
+
+      <a href="#home" class="mr-5 font-medium text-xl hover:text-blue-500">Home</a>
+      <a href="#exchange" class="mr-5 font-medium text-xl hover:text-blue-500">Exchange</a>
+      <a href="#stream" class="mr-5 font-medium text-xl hover:text-blue-500">Stream</a>
+      <a href="#features" class="mr-5 font-medium text-xl hover:text-blue-500">Features</a>
+      <a href="#faq" class="mr-5 font-medium text-xl hover:text-blue-500">Faq</a>
+      <a href="#contact" class="mr-5 font-medium text-xl hover:text-blue-500">Contact us</a>
+    </nav>
+
+    <!-- Buttons -->
+    <div class="hidden md:flex">
+      <button class="px-6 py-2 rounded-xl text-white font-semibold
+      bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500
+      shadow-lg hover:opacity-90 transition mr-2">
+        Login
+      </button>
+
+      <button class="px-6 py-2 rounded-xl text-white font-semibold
+      bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500
+      shadow-lg hover:opacity-90 transition">
+        Sign Up
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Mobile Buttons -->
+  <div id="mobile-buttons" class="hidden md:hidden px-5 pb-4 flex gap-4">
+    <button class="w-full px-6 py-2 rounded-xl text-white font-semibold
+    bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500
+    shadow-lg hover:opacity-90 transition">
+      Login
+    </button>
+
+    <button class="w-full px-6 py-2 rounded-xl text-white font-semibold
+    bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500
+    shadow-lg hover:opacity-90 transition">
+      Sign Up
+    </button>
+  </div>
+</header>
+
+
+    
+<!-- HERO SECTION -->
+<section id="home" class="w-full  text-white pt-10 pb-16 mt-5 ">
+  <div class="container mx-auto px-6 lg:px-12 flex flex-col-reverse lg:flex-row items-center">
+
+    <!-- LEFT TEXT CONTENT -->
+    <div class="lg:w-1/2 w-full mt-10 lg:mt-0">
+      <h1 class="font-extrabold leading-tight text-4xl sm:text-5xl lg:text-[65px]">
+        Buy, Sell & Accept <br>Cryptocurrency<br>With Ease
+      </h1>
+
+      <p class="mt-6 text-lg sm:text-xl max-w-xl">
+        A fast, secure, and user-friendly platform to trade Bitcoin, Ethereum, and
+        other digital assets. Join millions embracing the future of finance.
+      </p>
+
+      <!-- BUTTONS -->
+      <div class="flex mt-8 space-x-4">
+        <button class="px-10 py-3 rounded-xl text-white font-semibold
+          bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 shadow-lg hover:opacity-90 transition text-2xl">
+          Get Started
+        </button>
+        <p class="inline-flex items-center text-lg font-semibold cursor-pointer hover:text-blue-500">
+        <img src="./images/playbutton.svg" alt=""> <span class="m-2">How its works </span></p>
+
+        <!-- <button class="px-6 py-3 rounded-xl text-white font-semibold
+          bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 shadow-lg hover:opacity-90 transition">
+          <img src="./images/playbutton.svg" alt="">
+          How it works
+        </button> -->
+      </div>
+    </div>
+
+    <!-- RIGHT HERO IMAGE -->
+    <div class="lg:w-1/2 w-full flex justify-center ">
+     <img 
+  src="./images/banner.png" 
+  alt="Crypto Dashboard"
+  class="w-full max-w-[1100px] lg:max-w-[1200px] h-auto object-contain mx-auto drop-shadow-2xl translate-transform duration-300 scale-125 hover:scale-100 transition-transform"
+/>
+
+    </div>
+
+  </div>
+</section>
+
+
+      <!-- hero section -->
+       <!--  company logos -->
+      <section class="py-12 ">
+  <div class="container mx-auto px-5">
+
+    <div class="overflow-hidden">
+      <div id="logoTrack" class="flex space-x-12 transition-all duration-700">
+        <img src="./images/birdseye.svg" class="h-30 w-auto" />
+        <img src="./images/break.svg" class="h-30 w-auto" />
+        <img src="./images/keddar.svg" class="h-30 w-auto" />
+        <img src="./images/shield.svg" class="h-30 w-auto" />
+        <img src="./images/tandov.svg" class="h-30 w-auto" />
+        <img src="./images/tree.svg" class="h-30 w-auto" />
+        <!-- Duplicate for infinite loop -->
+        <img src="./images/birdseye.svg" class="h-30 w-auto" />
+        <img src="./images/break.svg" class="h-30 w-auto" />
+        <img src="./images/keddar.svg" class="h-30 w-auto" />
+        <img src="./images/shield.svg" class="h-30 w-auto" />
+        <img src="./images/tandov.svg" class="h-30 w-auto" />
+        <img src="./images/tree.svg" class="h-30 w-auto" />
+      </div>
+    </div>
+
+  </div>
+</section>
+
+        <!--  company logos -->
+
+        <!-- works card -->
+
+        <section class=" body-font" id="exchange">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="text-center mb-20">
+      <h1 class="lg:text-5xl sm:text-3xl  font-bold title-font text-white mb-4">How Its Works</h1>
+      <p class="text-xl leading-relaxed xl:w-2/4 lg:w-3/4 mx-auto text-white text-opacity-80">
+        Blue bottle crucifix vinyl post-ironic four dollar toast vegan taxidermy. Gastropub indxgo juice poutine, ramps microdosing banh mi pug VHS try-hard.
+      </p>
+      <div class="flex mt-6 justify-center ">
+        <div class="w-16 h-1 rounded-full bg-indigo-500 inline-flex"></div>
+      </div>
+    </div>
+    <div class="flex flex-wrap md:flex-nowrap gap-8 md:space-y-0 space-y-6">
+
+      <div class="p-4 md:w-1/3 flex flex-col text-center bg-[#0c1b44] items-center border-1 rounded-[20px] hover:shadow-lg hover:border-indigo-500 transition-transform duration-300 hover:scale-105 hover:drop-shadow-blue-500 ">
+        <div class="w-20 h-20 inline-flex items-center justify-center rounded-full bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 mb-5 flex-shrink-0 mt-[-55px]  ">
+          <img src="./images/icon-one.svg" alt="" class="translate-transform duration-300 hover:rotate-360 ">
+        </div>
+        <div class="flex-grow ">
+          <img src="./images/bg-arrow.svg" alt="">
+          <h2 class="text-white text-xl title-font font-bold mb-3">Create Account</h2>
+          <p class="leading-relaxed text-base">
+            create an account on our platform by providing your email, setting a secure password, and verifying your identity to ensure a safe trading environment.
+          </p>
+          <a class="mt-3 text-indigo-400 inline-flex items-center">Learn More
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="p-4 md:w-1/3 flex flex-col text-center items-center bg-[#0c1b44] border-1 rounded-[20px] hover:shadow-lg hover:border-indigo-500 transition-transform duration-300 hover:scale-105 ">
+        <div class="w-20 h-20 inline-flex items-center justify-center rounded-full bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 text-indigo-400 mb-5 flex-shrink-0 mt-[-55px]">
+          <img src="./images/icon-two.svg" alt="" class="translate-transform duration-300 hover:rotate-360 ">
+        </div>
+        <div class="flex-grow">
+          <img src="./images/bg-arrow.svg" alt="">
+          <h2 class="text-white text-xl title-font font-bold mb-3">Add Funds</h2>
+          <p class="leading-relaxed text-base">Blue bottle crucifix vinyl post-ironic four dollar toast vegan taxidermy. Gastropub indxgo juice poutine, ramps microdosing banh mi pug VHS try-hard.</p>
+          <a class="mt-3 text-indigo-400 inline-flex items-center">Learn More
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="p-4 md:w-1/3 flex flex-col text-center items-center bg-[#0c1b44] border-1 rounded-[20px] hover:shadow-lg hover:border-indigo-500 transition-transform duration-300 hover:scale-105 ">
+        <div class="w-20 h-20 inline-flex items-center justify-center rounded-full bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 text-indigo-400 mb-5 flex-shrink-0 mt-[-55px]">
+          <img src="./images/icon-three.svg" alt="" class="translate-transform duration-300 hover:rotate-360  ">
+        </div>
+        <div class="flex-grow">
+          <img src="./images/bg-arrow.svg" alt="">
+          <h2 class="text-white text-xl title-font font-bold mb-3">Buy Sell & Exchange</h2>
+          <p class="leading-relaxed text-base">Blue bottle crucifix vinyl post-ironic four dollar toast vegan taxidermy. Gastropub indxgo juice poutine, ramps microdosing banh mi pug VHS try-hard.</p>
+          <a class="mt-3 text-indigo-400 inline-flex items-center">Learn More
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+              <path d="M5 12h14M12 5l7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+         <!-- works card -->
+
+         <!-- pricing live stream --><!-- MARKET TREND SECTION -->
+<div class="w-full bg-gradient-to-br from-slate-950 via-blue-950 to-slate-950 rounded-2xl p-8 min-h-screen" id="stream">
+    <!-- Header -->
+    <div class="flex items-center justify-between mb-8">
+      <div>
+        <h1 class="text-3xl font-bold text-white mb-1">
+          Market Trend <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Live Stream</span>
+        </h1>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="text-slate-400 text-sm">Activate</span>
+        <button class="bg-gradient-to-r from-pink-500 to-pink-600 hover:from-pink-600 hover:to-pink-700 text-white px-6 py-2 rounded-lg font-semibold transition-all duration-300 shadow-lg shadow-pink-500/50">
+          Download Now
+        </button>
+      </div>
+    </div>
+
+    <!-- Table -->
+    <div class="overflow-x-auto">
+      <table class="w-full">
+        <!-- Table Header -->
+        <thead>
+          <tr class="border-b border-slate-700 hover:border-blue-500" >
+            <th class="text-left py-4 px-6 text-slate-400 font-semibold text-sm tracking-wider">#</th>
+            <th class="text-left py-4 px-6 text-slate-400 font-semibold text-sm tracking-wider">NAME</th>
+            <th class="text-left py-4 px-6 text-slate-400 font-semibold text-sm tracking-wider">PRICE</th>
+            <th class="text-left py-4 px-6 text-slate-400 font-semibold text-sm tracking-wider">CHANGE 24H</th>
+            <th class="text-left py-4 px-6 text-slate-400 font-semibold text-sm tracking-wider">MARKET CAP</th>
+            <th class="text-left py-4 px-6 text-slate-400 font-semibold text-sm tracking-wider">ACTION</th>
+          </tr>
+        </thead>
+
+        <!-- Table Body -->
+        <tbody>
+          <!-- Row 1: Bitcoin -->
+          <tr class="border-b border-slate-800/50 hover:bg-slate-300/30 transition-colors duration-200">
+            <td class="py-6 px-6">
+              <span class="text-slate-400 text-sm font-medium">1</span>
+            </td>
+            <td class="py-6 px-6">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-yellow-400 to-orange-500 flex items-center justify-center text-white font-bold text-lg shadow-lg">₿</div>
+                <span class="text-white font-semibold">Bitcoin(BTC)</span>
+              </div>
+            </td>
+            <td class="py-6 px-6">
+              <span class="text-white font-semibold">$16,458.23</span>
+            </td>
+            <td class="py-6 px-6">
+              <span class="font-semibold text-cyan-400">3.96%</span>
+            </td>
+            <td class="py-6 px-6">
+              <span class="text-white font-semibold">$16,828.25</span>
+            </td>
+            <td class="py-6 px-6">
+              <button class="font-semibold text-sm hover:opacity-80 transition-opacity text-blue-400">Buy</button>
+            </td>
+          </tr>
+
+          <!-- Row 2: Ethereum -->
+          <tr class="border-b border-slate-800/50 hover:bg-slate-300/30 transition-colors duration-200">
+            <td class="py-6 px-6">
+              <span class="text-slate-400 text-sm font-medium">2</span>
+            </td>
+            <td class="py-6 px-6">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-yellow-400 to-orange-500 flex items-center justify-center text-white font-bold text-lg shadow-lg">◎</div>
+                <span class="text-white font-semibold">Ethereum(ETH)</span>
+              </div>
+            </td>
+            <td class="py-6 px-6">
+              <span class="text-white font-semibold">$16,458.23</span>
+            </td>
+            <td class="py-6 px-6">
+              <span class="font-semibold text-cyan-400">3.96%</span>
+            </td>
+            <td class="py-6 px-6">
+              <span class="text-white font-semibold">$16,828.8</span>
+            </td>
+            <td class="py-6 px-6">
+              <button class="font-semibold text-sm hover:opacity-80 transition-opacity text-blue-400">Buy</button>
+            </td>
+          </tr>
+
+          <!-- Row 3: Tether -->
+          <tr class="border-b border-slate-800/50 hover:bg-slate-300/30 transition-colors duration-200">
+            <td class="py-6 px-6">
+              <span class="text-slate-400 text-sm font-medium">3</span>
+            </td>
+            <td class="py-6 px-6">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-yellow-400 to-orange-500 flex items-center justify-center text-white font-bold text-lg shadow-lg">₮</div>
+                <span class="text-white font-semibold">Tether(USDT)</span>
+              </div>
+            </td>
+            <td class="py-6 px-6">
+              <span class="text-white font-semibold">$16,458.23</span>
+            </td>
+            <td class="py-6 px-6">
+              <span class="font-semibold text-pink-500">-3.96%</span>
+            </td>
+            <td class="py-6 px-6">
+              <span class="text-white font-semibold">$16,828.3</span>
+            </td>
+            <td class="py-6 px-6">
+              <button class="font-semibold text-sm hover:opacity-80 transition-opacity text-pink-500">Sell</button>
+            </td>
+          </tr>
+
+          <!-- Row 4: Binance Coin -->
+          <tr class="border-b border-slate-800/50 hover:bg-slate-300/30 transition-colors duration-200">
+            <td class="py-6 px-6">
+              <span class="text-slate-400 text-sm font-medium">4</span>
+            </td>
+            <td class="py-6 px-6">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-yellow-400 to-orange-500 flex items-center justify-center text-white font-bold text-lg shadow-lg">◆</div>
+                <span class="text-white font-semibold">Binance Coin(BNB)</span>
+              </div>
+            </td>
+            <td class="py-6 px-6">
+              <span class="text-white font-semibold">$16,458.23</span>
+            </td>
+            <td class="py-6 px-6">
+              <span class="font-semibold text-pink-500">-3.96%</span>
+            </td>
+            <td class="py-6 px-6">
+              <span class="text-white font-semibold">$16,828.42</span>
+            </td>
+            <td class="py-6 px-6">
+              <button class="font-semibold text-sm hover:opacity-80 transition-opacity text-pink-500">Sell</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Footer Stats -->
+    <div class="mt-8 pt-8 border-t border-slate-700/50 grid grid-cols-3 gap-8 m-auto text-center w-full md:w-2/3">
+      <div>
+        <p class="text-slate-400 text-sm mb-2">Total Market Cap</p>
+        <p class="text-2xl font-bold text-white">$2.45T</p>
+      </div>
+      <div>
+        <p class="text-slate-400 text-sm mb-2">24h Trading Volume</p>
+        <p class="text-2xl font-bold text-white">$85.3B</p>
+      </div>
+      <div>
+        <p class="text-slate-400 text-sm mb-2">Bitcoin Dominance</p>
+        <p class="text-2xl font-bold text-white">42.5%</p>
+      </div>
+    </div>
+  </div>
+            <!-- pricing live stream -->
+
+            <!-- features card -->
+             <section class=" body-font" id="features">
+  <div class="container px-5 py-24 mx-auto flex flex-wrap">
+    <div class="flex flex-col text-center w-full mb-20">
+      <h2 class="text-xl text-purple-400 tracking-widest font-bold title-font mb-1">Features</h2>
+      <h1 class="sm:text-3xl lg:text-[50px] font-medium title-font text-white">The Most Trusted Platform  <br> For Digital Currency</h1>
+      <p class="lg:w-2/3 mx-auto leading-relaxed text-base mt-4 text-white text-opacity-80">
+        This the best platform to trade your crypto assets with low fees and reliable security.
+      </p>
+     
+    </div>
+    <div class="flex flex-wrap -m-4">
+      <div class="p-4 md:w-1/3">
+        <div class="flex rounded-[24px] h-full bg-[#0c1b44] bg-opacity-60 p-8 flex-col transition-transform duration-300 hover:scale-105 hover:drop-shadow-blue-500 hover:border-indigo-500 ">
+          <div class="flex items-center mb-3">
+            <div class="w-15 h-15 mr-3 inline-flex items-center justify-center rounded-full bg-gradient-to-r  from-pink-500 via-purple-500 to-blue-500 text-white flex-shrink-0 ">
+              <img src="./images/featureOne.svg" alt="" class="translate-transform duration-300 hover:rotate-360 ">
+            </div>
+            </div>
+            <h2 class="text-white text-lg title-font font-medium">Secure Storage</h2>
+          
+          <div class="flex-grow">
+            <p class="leading-relaxed text-base mt-3">
+              We provide secure storage solutions for your digital assets, utilizing advanced encryption and multi-signature wallets to ensure your investments are protected against theft and unauthorized access.
+            </p>
+            
+          </div>
+        </div>
+      </div>
+      <div class="p-4 md:w-1/3">
+        <div class="flex rounded-[24px] h-full bg-[#0c1b44] bg-opacity-60 p-8 flex-col transition-transform duration-300 hover:scale-105 hover:drop-shadow-blue-500 hover:border-indigo-500 ">
+          <div class="flex items-center mb-3">
+            <div class="w-15 h-15 mr-3 inline-flex items-center justify-center rounded-full bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 text-white flex-shrink-0">
+              <img src="./images/featureTwo.svg" alt="" class="translate-transform duration-300 hover:rotate-360 ">
+              </div>
+            </div>
+            <h2 class="text-white text-lg title-font font-medium">Free to Use</h2>
+          
+          <div class="flex-grow">
+            <p class="leading-relaxed text-base mt-3">
+              Our platform is free to use, allowing you to buy, sell, and manage your cryptocurrency without any hidden fees or charges, making it accessible for everyone to participate in the digital economy.
+            </p>
+           
+          </div>
+        </div>
+      </div>
+      <div class="p-4 md:w-1/3">
+        <div class="flex rounded-[24px] h-full bg-[#0c1b44] bg-opacity-60 p-8 flex-col transition-transform duration-300 hover:scale-105 hover:drop-shadow-blue-500 hover:border-indigo-500 ">
+          <div class="flex items-center mb-3">
+            <div class="w-15 h-15 mr-3 inline-flex items-center justify-center rounded-full bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 text-white flex-shrink-0">
+              <img src="./images/featureThree.svg" alt="" class="translate-transform duration-300 hover:rotate-360 ">
+              </div>
+            </div>
+            <h2 class="text-white text-lg title-font font-medium">Neptune</h2>
+          <div class="flex-grow">
+            <p class="leading-relaxed text-base mt-3">
+              Our platform is free to use, allowing you to buy, sell, and manage your cryptocurrency without any hidden fees or charges, making it accessible for everyone to participate in the digital economy.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+            <!-- features card -->  
+
+            <!-- wallet -->
+             <section class= " bg-[#0c1b44] body-font">
+  <div class="container mx-auto flex px-5 py-24 items-center justify-center flex-col">
+    <!-- <img class="lg:w-2/6 md:w-3/6 w-5/6 mb-10 object-cover object-center rounded" alt="hero" src="https://dummyimage.com/720x600"> -->
+    <div class="text-center lg:w-2/3 w-full">
+      <h1 class="title-font sm:text-4xl lg:text-[50px] mb-4 font-bold text-white ">A Simple, Secure Way to <br> Buy and Sell Cryptocurrency</h1>
+      <br>
+      <p class="leading-relaxed mb-8 text-xl text-gray-400 text-center ">Buy, sell, and manage digital assets with confidence on a platform built for speed, security, and simplicity — whether you're a beginner or a seasoned trader.</p>
+      <div class="flex justify-center">
+        <button class="inline-flex text-white bg-indigo-500 border-0 py-3 px-6 focus:outline-none hover:bg-indigo-600 rounded text-lg bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 shadow-lg hover:opacity-90 transition text-2xl rounded-full mt-4">Connect Wallet</button>
+       
+      </div>
+    </div>
+  </div>
+</section>
+            <!-- wallet --> 
+
+            <!-- trade anytime -->
+             <section class=" body-font" id="faq">
+  <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
+    <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6 md:mb-0 mb-10 ">
+      <img class="object-cover object-center rounded transform duration-300 scale-120 hover:scale-125 " alt="hero" src="./images/macbook.png" >
+    </div>
+    <div class="lg:flex-grow md:w-1/2 lg:pl-24 md:pl-16 flex flex-col md:items-start md:text-left items-center text-center">
+      <h1 class="title-font sm:text-4xl lg:text-[70px] mb-4 font-bold text-white">Trade Anytime, 
+        <br class="hidden lg:inline-block">Anywhere
+      </h1>
+      <p class="mb-8 leading-relaxed text-xl text-gray-400  ">
+    Trade Anytime, Anywhere
+      Access your crypto portfolio on the go with our secure, mobile-friendly platform. Whether you're at home or on the move, you can buy, sell, and manage assets 24/7 — no limits, no downtime.  </p>
+      <div class="flex justify-evenly space-x-20 md:flex-row flex-col ">
+    <img src="./images/mac.svg" alt="" class="translate-transform duration-300 hover:rotate-360 "> 
+     <img src="./images/appstore.svg" alt="" class="translate-transform duration-300 hover:rotate-360 "> 
+      <img src="./images/windows.svg" alt="" class="translate-transform duration-300 hover:rotate-360 "> 
+       <img src="./images/android.svg" alt="" class="md:h-20 md:w-20 md:h-30 w-20 translate-transform duration-300 hover:rotate-360 "> 
+      </div>
+    </div>
+  </div>
+</section>
+            <!-- trade anytime -->
+
+            <!-- accordian with pic -->
+    <section class="container mx-auto px-4 py-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Frequently Asked Questions</h2>
+        <p class="text-gray-400 text-center max-w-2xl mx-auto mb-12">Find answers to the most common questions about our platform and cryptocurrency trading.</p>
+        
+        <div class="max-w-3xl mx-auto space-y-4">
+            <!-- FAQ Item 1 -->
+            <div class="accordion bg-gray-800 rounded-xl border border-gray-700 overflow-hidden">
+                <button class="accordion-toggle w-full p-6 text-left flex justify-between items-center hover:bg-gray-750 transition">
+                    <span class="font-bold text-lg">How do I create an account on CryptoNext?</span>
+                    <i class="accordion-icon fas fa-chevron-down  transition-transform duration-300"></i>
+</button>
+                <div class="accordion-content px-6">
+                    <div class="pb-6 text-gray-300">
+                        <p>Creating an account on CryptoNext is simple and takes just a few minutes:</p>
+                        <ol class="list-decimal pl-5 mt-2 space-y-2">
+                            <li>Click the "Sign Up" button in the top right corner</li>
+                            <li>Enter your email address and create a secure password</li>
+                            <li>Verify your email address through the link we send you</li>
+                            <li>Complete the identity verification process (KYC)</li>
+                            <li>Set up two-factor authentication for added security</li>
+                            <li>Start trading once your account is approved</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- FAQ Item 2 -->
+            <div class="accordion bg-gray-800 rounded-xl border border-gray-700 overflow-hidden">
+                <button class="accordion-toggle w-full p-6 text-left flex justify-between items-center hover:bg-gray-750 transition">
+                    <span class="font-bold text-lg">What cryptocurrencies can I trade on your platform?</span>
+                    <i class="accordion-icon fas fa-chevron-down transition-transform"></i>
+                </button>
+                <div class="accordion-content px-6">
+                    <div class="pb-6 text-gray-300">
+                        <p>We support a wide range of popular cryptocurrencies including:</p>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+                            <div class="flex items-center space-x-2">
+                                <i class="fab fa-bitcoin text-orange-500"></i>
+                                <span>Bitcoin (BTC)</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fab fa-ethereum text-purple-500"></i>
+                                <span>Ethereum (ETH)</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-coins text-yellow-500"></i>
+                                <span>Cardano (ADA)</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fab fa-btc text-blue-500"></i>
+                                <span>Binance Coin (BNB)</span>
+                            </div>
+                        </div>
+                        <p class="mt-4">We regularly add new cryptocurrencies based on market demand and thorough security reviews.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- FAQ Item 3 -->
+            <div class="accordion bg-gray-800 rounded-xl border border-gray-700 overflow-hidden">
+                <button class="accordion-toggle w-full p-6 text-left flex justify-between items-center hover:bg-gray-750 transition">
+                    <span class="font-bold text-lg">How secure is my cryptocurrency on CryptoNext?</span>
+                    <i class="accordion-icon fas fa-chevron-down transition-transform"></i>
+                </button>
+                <div class="accordion-content px-6">
+                    <div class="pb-6 text-gray-300">
+                        <p>Security is our top priority. We employ multiple layers of protection:</p>
+                        <ul class="list-disc pl-5 mt-2 space-y-2">
+                            <li><strong>Cold Storage:</strong> 98% of user funds are stored in offline cold wallets</li>
+                            <li><strong>Two-Factor Authentication:</strong> Required for all account actions</li>
+                            <li><strong>Insurance:</strong> Digital assets are insured against theft or hacking</li>
+                            <li><strong>Regular Audits:</strong> Third-party security firms regularly audit our systems</li>
+                            <li><strong>Advanced Encryption:</strong> All data is encrypted using bank-level security protocols</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- FAQ Item 4 -->
+            <div class="accordion bg-gray-800 rounded-xl border border-gray-700 overflow-hidden">
+                <button class="accordion-toggle w-full p-6 text-left flex justify-between items-center hover:bg-gray-750 transition">
+                    <span class="font-bold text-lg">What are the trading fees on CryptoNext?</span>
+                    <i class="accordion-icon fas fa-chevron-down transition-transform"></i>
+                </button>
+                <div class="accordion-content px-6">
+                    <div class="pb-6 text-gray-300">
+                        <p>Our fee structure is designed to be competitive and transparent:</p>
+                        <div class="mt-4 overflow-x-auto">
+                            <table class="min-w-full border-collapse">
+                                <thead>
+                                    <tr class="border-b border-gray-700">
+                                        <th class="py-2 px-4 text-left">Tier</th>
+                                        <th class="py-2 px-4 text-left">30-Day Volume</th>
+                                        <th class="py-2 px-4 text-left">Maker Fee</th>
+                                        <th class="py-2 px-4 text-left">Taker Fee</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-b border-gray-800">
+                                        <td class="py-2 px-4">Standard</td>
+                                        <td class="py-2 px-4">$0 - $10K</td>
+                                        <td class="py-2 px-4">0.10%</td>
+                                        <td class="py-2 px-4">0.20%</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-800">
+                                        <td class="py-2 px-4">Silver</td>
+                                        <td class="py-2 px-4">$10K - $50K</td>
+                                        <td class="py-2 px-4">0.08%</td>
+                                        <td class="py-2 px-4">0.16%</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-800">
+                                        <td class="py-2 px-4">Gold</td>
+                                        <td class="py-2 px-4">$50K - $100K</td>
+                                        <td class="py-2 px-4">0.06%</td>
+                                        <td class="py-2 px-4">0.12%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- FAQ Item 5 -->
+            <div class="accordion bg-gray-800 rounded-xl border border-gray-700 overflow-hidden">
+                <button class="accordion-toggle w-full p-6 text-left flex justify-between items-center hover:bg-gray-750 transition">
+                    <span class="font-bold text-lg">How can I contact customer support?</span>
+                    <i class="accordion-icon fas fa-chevron-down transition-transform"></i>
+                </button>
+                <div class="accordion-content px-6">
+                    <div class="pb-6 text-gray-300">
+                        <p>We offer multiple ways to get in touch with our support team:</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4">
+                            <div>
+                                <h4 class="font-bold mb-2">Live Chat</h4>
+                                <p>Available 24/7 for immediate assistance with common issues.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold mb-2">Email Support</h4>
+                                <p>support@cryptonext.com - typically responds within 2 hours</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold mb-2">Phone Support</h4>
+                                <p>+1 (800) 123-4567 - available 9AM-9PM EST</p>
+                            </div>
+                            <div>
+                                <h4 class="font-bold mb-2">Help Center</h4>
+                                <p>Comprehensive knowledge base with tutorials and guides</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+            <!-- accordian with pic -->
+
+            <!-- contact -->
+             <section class=" body-font relative" id="contact">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-col text-center w-full mb-12">
+      <h1 class="sm:text-3xl lg:text-5xl font-bold title-font mb-4 text-white">Contact Us</h1>
+      <p class="lg:w-2/3 mx-auto leading-relaxed text-base mt-3 text-gray-400 ">
+        Have questions or need assistance? Our support team is here to help you with any inquiries or issues you may have. Reach out to us and we'll get back to you as soon as possible.
+      </p>
+    </div>
+    <div class="lg:w-1/2 md:w-2/3 mx-auto">
+      <div class="flex flex-wrap -m-2">
+        <div class="p-2 w-1/2">
+          <div class="relative">
+            <label for="name" class="leading-7 text-sm text-gray-400">Name</label>
+            <input type="text" id="name" name="name" class="w-full bg-gray-800 bg-opacity-40 rounded border border-white focus:border-indigo-500 focus:bg-gray-900 focus:ring-2 focus:ring-indigo-900 text-base outline-none text-gray-100 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+          </div>
+        </div>
+        <div class="p-2 w-1/2">
+          <div class="relative">
+            <label for="email" class="leading-7 text-sm text-gray-400">Email</label>
+            <input type="email" id="email" name="email" class="w-full bg-gray-800 bg-opacity-40 rounded border border-white focus:border-indigo-500 focus:bg-gray-900 focus:ring-2 focus:ring-indigo-900 text-base outline-none text-gray-100 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+          </div>
+        </div>
+        <div class="p-2 w-full">
+          <div class="relative">
+            <label for="message" class="leading-7 text-sm text-gray-400">Message</label>
+            <textarea id="message" name="message" class="w-full bg-gray-800 bg-opacity-40 rounded border border-white focus:border-indigo-500 focus:bg-gray-900 focus:ring-2 focus:ring-indigo-900 h-32 text-base outline-none text-gray-100 py-1 px-3 resize-none leading-6 transition-colors duration-200 ease-in-out"></textarea>
+          </div>
+        </div>
+        <div class="p-2 w-full">
+          <button class="flex mx-auto text-white bg-indigo-500 border-0 py-2 px-8 focus:outline-none hover:bg-indigo-600 rounded text-lg bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 shadow-lg hover:opacity-90 transition rounded-[30px]
+          " id="sendMsg">Send Message</button>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+            <!-- contact -->    
+
+            <!-- footer -->
+              <footer class=" border-t border-gray-800 py-6">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                      
+                       <img src="./images/logo.svg" alt="">
+                    </div>
+                    <p class="text-gray-400 mb-4">The most trusted platform for digital currency trading and management.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4 mt-3">Products</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Buy Crypto</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Exchange</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Wallet</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Card</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4 mt-3">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Careers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Press</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4 mt-3">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Help Center</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Contact Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">System Status</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Area Availability</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2023 CryptoNext. All rights reserved. Made by Iqra Aslam</p>
+            </div>
+        </div>
+    </footer>
+            <!-- footer -->
+  <script src="script.js"></script>
+ </body>
+</html>
